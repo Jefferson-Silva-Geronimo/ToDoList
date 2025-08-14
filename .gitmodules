@@ -1,0 +1,6 @@
+[submodule "ToDoList-FrontEnd"]
+	path = ToDoList-FrontEnd
+	url = https://github.com/Jefferson-Silva-Geronimo/ToDoList-FrontEnd.git
+[submodule "ToDoList-BackEnd"]
+	path = ToDoList-BackEnd
+	url = https://github.com/Jefferson-Silva-Geronimo/ToDoList-BackEnd.git
